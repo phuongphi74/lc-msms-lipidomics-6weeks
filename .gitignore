@@ -53,3 +53,12 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+# Raw mass spec & large archives (store in Google Drive instead)
+*.mzML
+*.mzXML
+*.abf
+*.raw
+*.zip
+*.gz
+data/raw/
+
