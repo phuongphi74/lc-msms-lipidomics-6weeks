@@ -1,0 +1,10 @@
+# Tự động chuẩn hóa ký tự xuống dòng về LF trên mọi hệ điều hành
+* text=auto eol=lf
+
+# Không bao giờ đụng vào file nhị phân (ảnh, video, dữ liệu thô, Excel/PDF)
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.pdf binary
+*.xlsx binary
+*.zip binary
